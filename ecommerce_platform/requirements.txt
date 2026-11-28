@@ -14,3 +14,4 @@ plotly==5.22.0
 faker==25.2.0
 python-dotenv==1.0.1
 werkzeug==3.0.3
+gunicorn 
