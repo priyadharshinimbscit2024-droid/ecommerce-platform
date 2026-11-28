@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ShopSense E-Commerce</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='company.css') }}">
+</head>
+
+<body>
+
+<header>
+    <link rel="stylesheet" href="{{ url_for('static', filename='company.css') }}">
+<header>
+    <h1>🛍 ShopSense</h1>
+    <p>AI Powered E-Commerce Platform</p>
+
+<section class="products">
+
+<h2>🔥 Trending Products</h2>
+
+<div class="card" onclick="showProduct('Smart Phone')">
+    <h3>📱 Smart Phone</h3>
+    <p>Latest technology smartphone</p>
+    <p>Price: ₹25000</p>
+    <button onclick="addCart(event,'Smart Phone')">Add to Cart</button>
+</div>
+
+<div class="card" onclick="showProduct('Laptop')">
+    <h3>💻 Laptop</h3>
+    <p>High performance laptop</p>
+    <p>Price: ₹55000</p>
+    <button onclick="addCart(event,'Laptop')">Add to Cart</button>
+</div>
+
+<div class="card" onclick="showProduct('Headphones')">
+    <h3>🎧 Headphones</h3>
+    <p>Wireless audio experience</p>
+    <p>Price: ₹3000</p>
+    <button onclick="addCart(event,'Headphones')">Add to Cart</button>
+</div>
+
+</section>
+
+<h2 id="cart">🛒 Cart: 0 items</h2>
+
+<script src="/static/script.js"></script>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">Products</a>
+    <a href="#">Cart</a>
+    <a href="#">Login</a>
+</nav>
+
+<section class="banner">
+    <h2>Welcome to ShopSense</h2>
+    <p>Find your favourite products with smart recommendations</p>
+    <button>Explore Products</button>
+</section>
+
+<section class="products">
+
+<h2>Trending Products</h2>
+<div class="card">
+    <h3>📱 Smart Phone</h3>
+    <p>Latest technology smartphone</p>
+    <p>Price: ₹25000</p>
+    <button>Add to Cart</button>
+</div>
+
+<div class="card">
+    <h3>💻 Laptop</h3>
+    <p>High performance laptop</p>
+    <p>Price: ₹55000</p>
+    <button>Add to Cart</button>
+</div>
+
+<div class="card">
+    <h3>🎧 Headphones</h3>
+    <p>Wireless audio experience</p>
+    <p>Price: ₹3000</p>
+    <button>Add to Cart</button>
+</div>
+
+
+</section>
+
+<footer>
+    <p>© 2026 ShopSense E-Commerce Platform</p>
+</footer>
+
+</body>
+</html>
